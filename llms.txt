@@ -1,0 +1,32 @@
+# Qunhong Zeng
+
+> Research Engineer at MiniMax in Beijing, China. I work on post-training LLMs for agentic coding.
+
+[Homepage](https://0x404.github.io/) · [GitHub](https://github.com/0x404) · [qunhongzeng@gmail.com](mailto:qunhongzeng@gmail.com) · [ORCID](https://orcid.org/0009-0000-4034-2492) · [ACL Anthology](https://aclanthology.org/people/qunhong-zeng/)
+
+## Profile
+
+- [Detailed profile](https://0x404.github.io/agent.md) with author order, research summaries, awards, PDFs and code.
+- [Structured profile](https://0x404.github.io/profile.json) with full author lists, dates and publication identifiers.
+
+## Education
+
+I earned my M.Eng. (2026) and B.Eng. (2023) from the School of Computer Science and Technology at [Beijing Institute of Technology](https://english.bit.edu.cn/). I worked on AI for software engineering (AI4SE) with my advisor, [Prof. Yuxia Zhang](https://yuxiazhang-bit.github.io/index.html).
+
+## Publications
+
+- [MiniMax-M4: Scaling Model Intelligence Under Compute Constraints](https://arxiv.org/abs/2612.11484v1) · Technical Report 2026 · Contributor
+- [The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence](https://arxiv.org/abs/2605.26494) · Technical Report 2026 · Contributor
+- [SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks](https://arxiv.org/abs/2602.12670) · [NeurIPS 2026 poster](https://neurips.cc/virtual/2026/loc/atlanta/poster/139353) · Co-author (19th of 61)
+- [OctoBench: Benchmarking Scaffold-Aware Instruction Following in Repository-Grounded Agentic Coding](https://aclanthology.org/2026.acl-long.269/) · ACL 2026 · Co-author (11th of 15)
+- [Evaluating Generated Commit Messages with Large Language Models](https://arxiv.org/abs/2507.10906) · [ICSE 2026](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/52/Evaluating-Generated-Commit-Messages-with-Large-Language-Models) · First author (1st of 8) · [ACM SIGSOFT Distinguished Paper Award](https://conf.researchr.org/info/icse-2026/awards#acm-sigsoft-distinguished-paper-awards)
+- [Enhancing Issue Localization Agent with Tool-Interactive Training](https://conf.researchr.org/details/icse-2026/icse-2026-research-track/95/Enhancing-Issue-Localization-Agent-with-Tool-Interactive-Training) · ICSE 2026 · Co-author (3rd of 6)
+- [A First Look at Conventional Commits Classification](https://conf.researchr.org/details/icse-2025/icse-2025-research-track/28/A-First-Look-at-Conventional-Commits-Classification) · ICSE 2025 · First author (1st of 4)
+
+## Selected experience
+
+- MiniMax · Research Engineer (Jul 2025 – Present) · SFT/RL data pipelines and their infrastructure
+- ByteDance · Research Intern (Aug 2024 – Jun 2025)
+- OneFlow · Framework Intern (Mar 2024 – Sep 2024) · Added support for NPUs to the OneFlow framework.
+- Momenta · HD-Map Backend Intern (Sep 2022 – Jan 2023)
+- ByteDance · AI-Lab Intern (Dec 2021 – Jun 2022)
